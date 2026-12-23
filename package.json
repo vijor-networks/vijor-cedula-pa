@@ -1,0 +1,23 @@
+{
+  "name": "@vijor-networks/cedula-pa",
+  "version": "1.0.0",
+  "description": "Cédula panameña: normalizar, validar, enmascarar y tachar en texto",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vijor-networks/vijor-cedula-pa.git"
+  },
+  "keywords": [
+    "cedula-pa",
+    "panama",
+    "vijor-networks"
+  ]
+}
